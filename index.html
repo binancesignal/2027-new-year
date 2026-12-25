@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="si">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>අලුත් අවුරුදු ටෝකන් තරගය</title>
+<meta name="description" content="2027 අලුත් අවුරුදු ටෝකන් තරගය">
+<!-- Deploy කළ පසු YOUR-SITE වෙනස් කරන්න -->
+<meta property="og:title" content="අලුත් අවුරුදු ටෝකන් තරගය 2027">
+<meta property="og:description" content="කොන්දේසි කියවා තරගයට සහභාගී වන්න.">
+<meta property="og:image" content="https://YOUR-SITE.pages.dev/preview.png">
+<meta property="og:url" content="https://YOUR-SITE.pages.dev/">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Sinhala:wght@400;600;800&family=Gemunu+Libre:wght@800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="fx" aria-hidden="true"></div>
+<header><div class="sun" aria-hidden="true"></div><p>අලුත් අවුරුදු ටෝකන් තරගය <b>2027</b></p></header>
+<main>
+<section id="s1" class="card">
+  <h1>අලුත් අවුරුදු ටෝකන් තරගයට සාදරයෙන් පිළිගනිමු!</h1>
+  <p>2027 අලුත් අවුරුද්ද වෙනුවෙන් විශේෂ ටෝකන් තරගයට සහභාගී වන්න.</p>
+  <label for="phone">ඔබගේ ජංගම දුරකථන අංකය</label>
+  <input id="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="07X XXX XXXX">
+  <p id="err" class="err" role="alert"></p>
+  <p class="note">අංකය ඔබගේ උපාංගයේ පමණක් සුරැකේ. එය ස්වයංක්‍රීයව කිසිවෙකුට නොයැවේ. ඔබ ත්‍යාග ඉල්ලීමක් WhatsApp මගින් යැවුවහොත් පමණක් සංවිධායකට ලැබේ.</p>
+  <button id="go1">ඉදිරියට යන්න</button>
+</section>
+
+<section id="s2" class="card" hidden>
+  <h2>තරගයට ඇතුළත් වීමට පියවර 3ක් සම්පූර්ණ කරන්න!</h2>
+  <p>ඔබගේ මිතුරන් සමඟ මෙම තරගය WhatsApp Groups 3ක Share කරන්න.</p>
+  <p class="note">WhatsApp විවෘත වීමෙන් පණිවිඩය Group එකකට යැවූ බව තහවුරු නොවේ. අපට එය පරීක්ෂා කළ නොහැක. පහත ප්‍රගතිය ඔබ දන්වන දේ මත පමණි. Group නීතිවලට ගරු කර, කැමති අය සිටින තැන්වලට පමණක් යවන්න.</p>
+  <progress id="bar" max="3" value="0"></progress>
+  <p id="count" aria-live="polite"></p>
+  <ol id="steps"></ol>
+  <button id="go2" disabled>රෝදය වෙත යන්න</button>
+</section>
+
+<section id="s3" class="card" hidden>
+  <h2>ටෝකන් රෝදය කරකවන්න</h2>
+  <div class="wheelbox"><i class="pointer"></i><div id="wheel"></div><div class="hub">🌺</div></div>
+  <p class="note">කොටස් 4 ටම සමාන සම්භාවිතාවක් (25%) ඇත. බ්‍රවුසරයේ අහඹු ජනකය (crypto) මගින් ප්‍රතිඵලය තෝරයි. එක් උපාංගයකට එක් වරක්.</p>
+  <label class="chk"><input type="checkbox" id="sound" checked> ශබ්දය</label>
+  <button id="spin">කරකවන්න</button>
+</section>
+
+<section id="s4" class="card" hidden>
+  <h2>සුබ පැතුම්! 🎉</h2>
+  <p>ඔබගේ තරග ප්‍රතිඵලය:</p>
+  <p class="prize"></p>
+  <button id="go4">ඊළඟට යන්න</button>
+</section>
+
+<section id="s5" class="card" hidden>
+  <h2>ඔබගේ ටෝකන් ලබාගන්න!</h2>
+  <p class="prize"></p>
+  <p>ලියාපදිංචි අංකය: <b id="myphone"></b></p>
+  <p class="note">මෙය තරග ප්‍රතිඵලයකි. ටෝකන් තවම ඔබට බැර කර නැත.</p>
+  <h3>ලබාගන්නා ආකාරය</h3>
+  <ol>
+    <li>මෙම පිටුවේ Screenshot එකක් ගන්න.</li>
+    <li>පහත බොත්තමෙන් සංවිධායකට ඉල්ලීමක් යවන්න.</li>
+    <li>සංවිධායකගේ තහවුරු කිරීම ලැබෙන තුරු රැඳී සිටින්න.</li>
+  </ol>
+  <div class="terms"></div>
+  <button id="claim">WhatsApp මගින් ඉල්ලීම යවන්න</button>
+</section>
+
+<details><summary>තරග කොන්දේසි</summary><div class="terms"></div></details>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
